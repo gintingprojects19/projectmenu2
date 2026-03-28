@@ -1,0 +1,271 @@
+*{
+    margin: 0;
+}
+#menubar{
+    position: fixed;
+    z-index: 99;
+    width: 100%;
+
+}
+#foto{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+}
+a{
+    text-decoration: none;
+}
+body{
+    font-family: "Bubbler One", sans-serif;
+  font-weight: 400;
+  font-style: normal
+}
+#codemenu{
+    width: 100%;
+    height: 15vh;
+    background-color: darkred;
+}
+#sosmed{
+    width: 100%;
+    height: 5vh;
+    background-color: rgb(91, 1, 1);
+}
+#name-menu{
+    width: 100%;
+    height: 10vh;
+    background-color: rgb(116, 3, 3);
+    display: flex;
+}
+#name{
+    width: 30%;
+    height: 10vh;
+   
+}
+#myname{
+    color: white;
+    text-align: center;
+    line-height: 10vh;
+}
+#menu{
+    width: 70%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 1vh;
+}
+.listmenu{
+    width: 10%;
+    height: 8vh;
+    transition: 0.3s;
+    border-radius: 5%;
+   
+    
+    
+}
+.listmenu:hover{
+    border-bottom: 5px solid rgb(5, 5, 4) ;
+    cursor: pointer;
+    background-color: rgb(158, 55, 0);
+
+   
+
+}
+.clickmenu{
+    color: white;
+    text-align: center;
+    line-height: 8vh;
+}
+#landingpage{
+    width: 100%;
+    height: 85vh;
+    background-color: rgb(28, 23, 23);
+    padding-top: 15vh;
+}
+#iconmenu{
+    width: 50px;
+    height: 50px;
+    background-color: black;
+    position: fixed;
+    z-index: 999;
+    
+    display: none;
+}
+.icon{
+    color: white;
+    text-align: center;
+    line-height: 50px;
+    
+    
+}
+#closemenu{
+    display: none;
+}
+#icon-contact{
+    width: 15%;
+    margin: auto;
+    transition: 0.5s;
+
+}
+#icon-contact:hover{
+    width: 20%;
+    margin: auto;
+    cursor: pointer;
+    
+
+}
+#wa{
+    color: white;
+    text-align: center;
+    font-size: 10pt;
+}
+#set-icon-contact{
+    width: 100%;
+}
+#icon-sosmed-footer{
+    width: 100%;
+    height: 100px;
+   
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 25px;
+}
+.sosmed-gbr{
+    width: 10%;
+    height: 50px;
+   
+}
+.set-gbr-sosmed{
+    width: 100%;
+    transition: 0.6s;
+
+}
+.set-gbr-sosmed:hover{
+    padding-top: 10px;
+    border-bottom: 2px solid red;
+    cursor: pointer;
+}
+/*Content : artikel*/
+
+#content{
+    width: 100%;
+    height: 1000px;
+    padding-top: 17vh;
+    background-color: rgb(42, 34, 34);
+   
+}
+/*data-footer*/
+#data-footer{
+    width: 100%;
+   
+    background-color: rgb(11, 1, 1);
+    display: flex;
+}
+.footer-info{
+    width: 25%;
+    height: 100%;
+    padding-top: 10px;
+}
+.jdlfooter{
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+.detail{
+    width: 90%;
+    text-align: center;
+    color: white;
+    margin: auto;
+    
+}
+.info-lainnya{
+   color: white;
+   
+}
+.info-lainnya li{
+    color: white;
+    padding: 3px;
+    font-size: 10pt;
+}
+.info-lainnya li:hover{
+    background-color: white;
+    color: black;
+}
+#hakcipta{
+    width: 100%;
+    background-color: darkred;
+}
+#copyright{
+    color: white;
+    font-size: 10pt;
+    text-align: center;
+    padding: 5px;
+}
+/*Mobile setting for menu*/
+@media screen and (max-width:600px){
+    #iconmenu{
+        display: block;
+        right: 1%;
+        top: 1%;
+        border: 1px solid red;
+    }
+    #iconmenu:hover{
+        cursor: pointer;
+        background-color: rgb(230, 61, 61);
+    }
+    #menu{
+     display: none;
+     position: absolute;   
+     width: 50%;
+     background-color: rgb(80, 28, 28);
+     height: 70vh;
+     margin-left: 50%;
+     z-index: 9999;
+     top: 11vh;
+     padding-top: 10vh;
+     transition: 0.5s;
+     
+    }
+    .listmenu{
+        margin-left: 20%;
+        width: 60%;
+        margin-top: 6px;
+        border: 1px solid white;
+    }
+    .listmenu:hover{
+        border-bottom: none;
+        background-color: rgb(142, 128, 4);
+        border: none;
+    }
+    #data-footer{
+        display: block;
+       height: 100%;
+       
+    }
+ 
+    .detail{
+        width: 80vw;
+       text-align: center;
+       margin-left: 10vw;
+    }
+    #name{
+        width: 100%;
+    }
+    #myname{
+         text-align: left;
+         margin-left: 10%;
+    }
+    .info-lainnya{
+        width: 80vw;
+        
+    }
+    .footer-info{
+        width: 100%;
+    }
+
+};
+/*hanya sampel */
+#foto{
+    width: 500px;
+    height: 500px;
+    background-color: white;
+}
